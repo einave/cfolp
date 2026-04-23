@@ -1,0 +1,1478 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CFO על השולחן | הירשהורן פיננסים</title>
+<meta name="description" content="שבוע. שני מפגשים. תמונת מצב מלאה של העסק שלך. תזרים, תקציב, נקודת איזון, תוכנית מיסוי.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800;900&family=Frank+Ruhl+Libre:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --navy: #1F3A5F;
+  --navy-dark: #152740;
+  --navy-deep: #0D1A2E;
+  --gold: #C9A961;
+  --gold-light: #E6D49E;
+  --gold-dark: #A68A44;
+  --cream: #F4F1EC;
+  --cream-dark: #E8E2D6;
+  --cream-deep: #DDD5C4;
+  --white: #FEFDFB;
+  --black: #0A0A0A;
+  --gray: #6B6B6B;
+  --gray-light: #A8A8A8;
+  --green: #2E7D32;
+  --red: #C62828;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Heebo', sans-serif;
+  color: var(--navy);
+  background: var(--cream);
+  line-height: 1.6;
+  font-size: 16px;
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ================= HERO ================= */
+.hero {
+  background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy) 60%, var(--navy-dark) 100%);
+  color: var(--white);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  padding: 60px 0 80px;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -200px;
+  left: -200px;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(201,169,97,0.15) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  bottom: -100px;
+  right: -100px;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(201,169,97,0.1) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+.hero-grid-bg {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(201,169,97,0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(201,169,97,0.05) 1px, transparent 1px);
+  background-size: 60px 60px;
+  mask-image: radial-gradient(ellipse at center, black 40%, transparent 75%);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+.hero-kicker {
+  display: inline-block;
+  font-size: 12px;
+  letter-spacing: 6px;
+  color: var(--gold);
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-bottom: 32px;
+  padding: 10px 20px;
+  border: 1px solid var(--gold);
+  border-radius: 100px;
+  animation: fadeInDown 0.8s ease-out;
+}
+
+.hero-title {
+  font-family: 'Frank Ruhl Libre', serif;
+  font-size: clamp(52px, 9vw, 120px);
+  font-weight: 900;
+  line-height: 0.95;
+  margin-bottom: 32px;
+  animation: fadeInUp 0.8s ease-out 0.2s both;
+}
+
+.hero-title .gold {
+  color: var(--gold);
+  font-style: italic;
+}
+
+.hero-title .block {
+  display: block;
+}
+
+.hero-subtitle {
+  font-size: clamp(18px, 2.2vw, 26px);
+  font-weight: 300;
+  color: var(--gold-light);
+  max-width: 680px;
+  line-height: 1.5;
+  margin-bottom: 48px;
+  border-right: 4px solid var(--gold);
+  padding-right: 24px;
+  animation: fadeInUp 0.8s ease-out 0.4s both;
+}
+
+.hero-cta-wrap {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+  animation: fadeInUp 0.8s ease-out 0.6s both;
+}
+
+.cta {
+  display: inline-block;
+  padding: 20px 44px;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  border: none;
+}
+
+.cta-primary {
+  background: var(--gold);
+  color: var(--navy-deep);
+  border: 2px solid var(--gold);
+}
+
+.cta-primary:hover {
+  background: var(--gold-light);
+  border-color: var(--gold-light);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(201,169,97,0.4);
+}
+
+.cta-secondary {
+  background: transparent;
+  color: var(--gold-light);
+  border: 2px solid rgba(201,169,97,0.4);
+}
+
+.cta-secondary:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+/* WhatsApp CTA */
+.cta-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.cta-whatsapp .wa-icon {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+}
+
+.hero-price {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-right: auto;
+  padding: 12px 20px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(201,169,97,0.2);
+  border-radius: 4px;
+}
+
+.hero-price .amount {
+  font-family: 'Frank Ruhl Libre', serif;
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--gold);
+}
+
+.hero-price .label {
+  font-size: 12px;
+  color: var(--gold-light);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* ================= SCROLL INDICATOR ================= */
+.scroll-indicator {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 1px;
+  height: 50px;
+  background: linear-gradient(to bottom, var(--gold), transparent);
+  animation: bounce 2s ease-in-out infinite;
+}
+
+/* ================= SECTION BASE ================= */
+section {
+  padding: 120px 0;
+  position: relative;
+}
+
+.section-kicker {
+  display: inline-block;
+  font-size: 11px;
+  letter-spacing: 5px;
+  color: var(--gold-dark);
+  text-transform: uppercase;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.section-title {
+  font-family: 'Frank Ruhl Libre', serif;
+  font-size: clamp(36px, 5vw, 64px);
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 32px;
+  color: var(--navy-deep);
+}
+
+.section-title .gold {
+  color: var(--gold-dark);
+  font-style: italic;
+}
+
+.section-lead {
+  font-size: 20px;
+  color: var(--navy);
+  max-width: 680px;
+  line-height: 1.7;
+}
+
+/* ================= PAIN SECTION ================= */
+.pain {
+  background: var(--cream);
+  position: relative;
+}
+
+.pain-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin-top: 64px;
+  max-width: 800px;
+}
+
+.pain-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 28px 32px;
+  background: var(--white);
+  border-radius: 6px;
+  border-right: 4px solid var(--red);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pain-item:hover {
+  transform: translateX(-6px);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+}
+
+.pain-item .icon {
+  font-size: 28px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.pain-item .text {
+  font-size: 17px;
+  font-weight: 500;
+  color: var(--navy);
+  line-height: 1.6;
+}
+
+.pain-conclusion {
+  margin-top: 64px;
+  padding: 48px;
+  background: var(--navy-deep);
+  color: var(--white);
+  border-radius: 8px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.pain-conclusion::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 80px;
+  height: 80px;
+  background: var(--gold);
+  clip-path: polygon(100% 0, 0 0, 100% 100%);
+}
+
+.pain-conclusion p {
+  font-family: 'Frank Ruhl Libre', serif;
+  font-size: clamp(22px, 3vw, 32px);
+  font-weight: 700;
+  line-height: 1.4;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.pain-conclusion .gold {
+  color: var(--gold);
+}
+
+/* ================= SOLUTION SECTION ================= */
+.solution {
+  background: var(--white);
+  position: relative;
+}
+
+.solution-hero {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.solution-hero .name {
+  font-family: 'Frank Ruhl Libre', serif;
+  font-size: clamp(56px, 8vw, 100px);
+  font-weight: 900;
+  color: var(--navy-deep);
+  line-height: 0.95;
+  margin: 32px 0;
+}
+
+.solution-hero .name .gold {
+  color: var(--gold-dark);
+  font-style: italic;
+  display: block;
+}
+
+.solution-hero .tagline {
+  font-size: 22px;
+  color: var(--navy);
+  font-weight: 300;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Timeline */
+.timeline {
+  max-width: 900px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 60px;
+  bottom: 60px;
+  right: 40px;
+  width: 2px;
+  background: linear-gradient(to bottom, transparent, var(--gold), var(--gold), transparent);
+}
+
+.timeline-item {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  gap: 32px;
+  align-items: start;
+  padding: 32px 0;
+  position: relative;
+}
+
+.timeline-dot {
+  width: 80px;
+  height: 80px;
+  background: var(--navy-deep);
+  color: var(--gold);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Frank Ruhl Libre', serif;
+  font-size: 32px;
+  font-weight: 900;
+  border: 3px solid var(--gold);
+  position: relative;
+  z-index: 2;
+  box-shadow: 0 0 0 8px var(--white);
+}
+
+.timeline-content {
+  padding-top: 12px;
+}
+
+.timeline-content .when {
+  font-size: 12px;
+  color: var(--gold-dark);
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.timeline-content h3 {
+  font-family: 'Frank Ruhl Libre', serif;
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--navy-deep);
+  margin-bottom: 12px;
+}
+
+.timeline-content p {
+  font-size: 16px;
+  color: var(--navy);
+  line-height: 1.7;
+}
+
+/* ================= DELIVERABLES ================= */
+.deliverables {
+  background: var(--navy-deep);
+  color: var(--white);
+  position: relative;
+  overflow: hidden;
+}
+
+.deliverables::before {
+  content: '';
+  position: absolute;
+  top: -100px;
+  left: -100px;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(201,169,97,0.1) 0%, transparent 70%);
+}
+
+.deliverables .section-title {
+  color: var(--white);
+}
+
+.deliverables .section-title .gold {
+  color: var(--gold);
+}
+
+.deliverables .section-lead {
+  color: var(--gold-light);
+}
+
+.deliverables-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin-top: 64px;
+  position: relative;
+  z-index: 2;
+}
+
+.deliverable {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(201,169,97,0.2);
+  padding: 32px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.deliverable::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 40px;
+  height: 40px;
+  background: var(--gold);
+  clip-path: polygon(100% 0, 0 0, 100% 100%);
+  opacity: 0.8;
+  transition: opacity 0.3s ease;
+}
+
+.deliverable:hover {
+  background: rgba(255,255,255,0.06);
+  border-color: var(--gold);
+  transform: translateY(-4px);
+}
+
+.deliverable:hover::before {
+  opacity: 1;
+}
+
+.deliverable .num {
+  font-family: 'Frank Ruhl Libre', serif;
+  font-size: 14px;
+  color: var(--gold);
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.deliverable h4 {
+  font-family: 'Frank Ruhl Libre', serif;
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--white);
+  margin-bottom: 12px;
+  line-height: 1.3;
+}
+
+.deliverable p {
+  font-size: 15px;
+  color: var(--gold-light);
+  line-height: 1.6;
+}
+
+/* ================= FIT ================= */
+.fit {
+  background: var(--cream);
+}
+
+.fit-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  margin-top: 64px;
+}
+
+.fit-card {
+  padding: 40px;
+  border-radius: 8px;
+  background: var(--white);
+  border-top: 4px solid;
+}
+
+.fit-card.yes {
+  border-top-color: var(--green);
+}
+
+.fit-card.no {
+  border-top-color: var(--red);
+}
+
+.fit-card h3 {
+  font-family: 'Frank Ruhl Libre', serif;
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 24px;
+  color: var(--navy-deep);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.fit-card.yes h3::before {
+  content: '✓';
+  width: 44px;
+  height: 44px;
+  background: var(--green);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+
+.fit-card.no h3::before {
+  content: '✕';
+  width: 44px;
+  height: 44px;
+  background: var(--red);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+
+.fit-card ul {
+  list-style: none;
+}
+
+.fit-card li {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--cream-dark);
+  font-size: 16px;
+  color: var(--navy);
+  line-height: 1.5;
+}
+
+.fit-card li:last-child {
+  border-bottom: none;
+}
+
+/* ================= ABOUT EINAV ================= */
+.about {
+  background: var(--white);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 64px;
+  align-items: center;
+  margin-top: 48px;
+}
+
+.about-visual {
+  position: relative;
+  aspect-ratio: 4/5;
+  background: linear-gradient(135deg, var(--navy-deep), var(--navy));
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gold);
+  font-family: 'Frank Ruhl Libre', serif;
+  font-size: 220px;
+  font-weight: 900;
+  position: relative;
+  letter-spacing: 2px;
+}
+
+.about-visual::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(rgba(201,169,97,0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(201,169,97,0.06) 1px, transparent 1px);
+  background-size: 50px 50px;
+}
+
+.about-visual::after {
+  content: '';
+  position: absolute;
+  inset: 30px;
+  border: 1px solid rgba(201,169,97,0.25);
+  border-radius: 4px;
+  pointer-events: none;
+}
+
+.about-visual .initials {
+  position: relative;
+  z-index: 2;
+  line-height: 1;
+}
+
+.about-text .intro {
+  font-family: 'Frank Ruhl Libre', serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--navy-deep);
+  line-height: 1.4;
+  margin-bottom: 32px;
+}
+
+.about-text p {
+  font-size: 17px;
+  color: var(--navy);
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.about-credentials {
+  display: flex;
+  gap: 32px;
+  margin-top: 32px;
+  padding-top: 32px;
+  border-top: 1px solid var(--cream-dark);
+  flex-wrap: wrap;
+}
+
+.credential {
+  flex: 1;
+  min-width: 140px;
+}
+
+.credential .num {
+  font-family: 'Frank Ruhl Libre', serif;
+  font-size: 44px;
+  font-weight: 900;
+  color: var(--gold-dark);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+.credential .label {
+  font-size: 13px;
+  color: var(--gray);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+/* ================= INVESTMENT ================= */
+.investment {
+  background: var(--cream);
+  text-align: center;
+}
+
+.price-card {
+  max-width: 640px;
+  margin: 64px auto 0;
+  background: var(--white);
+  padding: 64px 48px;
+  border-radius: 12px;
+  box-shadow: 0 20px 60px rgba(31,58,95,0.1);
+  position: relative;
+  border: 1px solid var(--cream-dark);
+}
+
+.price-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 6px;
+  background: linear-gradient(to left, var(--gold-dark), var(--gold), var(--gold-light), var(--gold), var(--gold-dark));
+  border-radius: 12px 12px 0 0;
+}
+
+.price-amount {
+  font-family: 'Frank Ruhl Libre', serif;
+  font-size: 96px;
+  font-weight: 900;
+  color: var(--navy-deep);
+  line-height: 1;
+  margin-bottom: 12px;
+}
+
+.price-amount .currency {
+  font-size: 48px;
+  color: var(--gold-dark);
+  vertical-align: super;
+}
+
+.price-label {
+  font-size: 14px;
+  color: var(--gold-dark);
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-bottom: 40px;
+}
+
+.price-includes {
+  text-align: right;
+  margin: 40px 0;
+  padding: 32px;
+  background: var(--cream);
+  border-radius: 8px;
+}
+
+.price-includes .title {
+  font-family: 'Frank Ruhl Libre', serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--navy-deep);
+  margin-bottom: 16px;
+}
+
+.price-includes ul {
+  list-style: none;
+}
+
+.price-includes li {
+  padding: 8px 0;
+  padding-right: 28px;
+  position: relative;
+  font-size: 15px;
+  color: var(--navy);
+}
+
+.price-includes li::before {
+  content: '✓';
+  position: absolute;
+  right: 0;
+  color: var(--gold-dark);
+  font-weight: 900;
+  font-size: 16px;
+}
+
+/* ================= FAQ ================= */
+.faq {
+  background: var(--white);
+}
+
+.faq-list {
+  max-width: 900px;
+  margin: 64px auto 0;
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--cream-dark);
+  padding: 24px 0;
+}
+
+.faq-q {
+  font-family: 'Frank Ruhl Libre', serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--navy-deep);
+  cursor: pointer;
+  position: relative;
+  padding-left: 40px;
+  transition: color 0.2s ease;
+  list-style: none;
+}
+
+.faq-q::-webkit-details-marker {
+  display: none;
+}
+
+.faq-q::before {
+  content: '+';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 32px;
+  height: 32px;
+  background: var(--cream);
+  color: var(--navy-deep);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: 400;
+  transition: all 0.3s ease;
+}
+
+details[open] .faq-q::before {
+  content: '−';
+  background: var(--gold);
+  color: var(--white);
+  transform: translateY(-50%) rotate(180deg);
+}
+
+.faq-q:hover {
+  color: var(--gold-dark);
+}
+
+.faq-a {
+  padding: 16px 0 0 0;
+  font-size: 16px;
+  color: var(--navy);
+  line-height: 1.8;
+}
+
+/* ================= FINAL CTA ================= */
+.final-cta {
+  background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy) 100%);
+  color: var(--white);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.final-cta::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(201,169,97,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(201,169,97,0.04) 1px, transparent 1px);
+  background-size: 50px 50px;
+  mask-image: radial-gradient(ellipse at center, black 40%, transparent 80%);
+}
+
+.final-cta-content {
+  position: relative;
+  z-index: 2;
+}
+
+.final-cta .section-title {
+  color: var(--white);
+  max-width: 900px;
+  margin: 0 auto 24px;
+}
+
+.final-cta .section-title .gold {
+  color: var(--gold);
+}
+
+.final-cta p {
+  font-size: 20px;
+  color: var(--gold-light);
+  max-width: 640px;
+  margin: 0 auto 48px;
+}
+
+/* ================= FOOTER ================= */
+footer {
+  background: var(--navy-deep);
+  color: var(--gold-light);
+  padding: 40px 0;
+  text-align: center;
+  border-top: 1px solid rgba(201,169,97,0.2);
+}
+
+footer .brand {
+  font-family: 'Frank Ruhl Libre', serif;
+  font-size: 20px;
+  color: var(--gold);
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+footer p {
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+/* ================= ANIMATIONS ================= */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50% { transform: translateX(-50%) translateY(10px); }
+}
+
+/* Reveal on scroll */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+  section { padding: 80px 0; }
+
+  .fit-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .about-visual {
+    max-width: 320px;
+    margin: 0 auto;
+    aspect-ratio: 1;
+    font-size: 72px;
+  }
+
+  .timeline::before {
+    right: 30px;
+  }
+
+  .timeline-item {
+    grid-template-columns: 60px 1fr;
+    gap: 20px;
+  }
+
+  .timeline-dot {
+    width: 60px;
+    height: 60px;
+    font-size: 24px;
+    box-shadow: 0 0 0 6px var(--white);
+  }
+
+  .price-card {
+    padding: 40px 24px;
+  }
+
+  .price-amount {
+    font-size: 72px;
+  }
+
+  .pain-conclusion {
+    padding: 32px 24px;
+  }
+
+  .hero-cta-wrap {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .cta {
+    width: 100%;
+    text-align: center;
+  }
+
+  .hero-price {
+    margin-right: 0;
+    margin-top: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  section { padding: 64px 0; }
+  .container { padding: 0 16px; }
+
+  .hero {
+    min-height: auto;
+    padding: 80px 0 60px;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="hero-grid-bg"></div>
+  <div class="container hero-content">
+    <span class="hero-kicker">שירות VIP · עסקים מ-600K מחזור ומעלה</span>
+
+    <h1 class="hero-title">
+      <span class="block">את מוכרת יפה.</span>
+      <span class="block gold">איפה הכסף?</span>
+    </h1>
+
+    <p class="hero-subtitle">
+      דוח רווח והפסד מראה לך מספר אחד. בחשבון הבנק יש מספר אחר. ההפרש ביניהם - זה מה שמפריע לך לישון.
+    </p>
+
+    <div class="hero-cta-wrap">
+      <a href="https://wa.me/972542885701?text=%D7%94%D7%99%D7%99%20%D7%A2%D7%99%D7%A0%D7%91%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%93%D7%A3%20%D7%94%D7%A0%D7%97%D7%99%D7%AA%D7%94%20%D7%A9%D7%9C%20CFO%20%D7%A2%D7%9C%20%D7%94%D7%A9%D7%95%D7%9C%D7%97%D7%9F%20%D7%95%D7%90%D7%A0%D7%99%20%D7%A8%D7%95%D7%A6%D7%94%20%D7%9C%D7%93%D7%91%D7%A8" target="_blank" rel="noopener" class="cta cta-primary cta-whatsapp" data-whatsapp>
+        <svg class="wa-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.297-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+        </svg>
+        אני רוצה את זה
+      </a>
+      <a href="#solution" class="cta cta-secondary">תספרי לי עוד</a>
+    </div>
+  </div>
+
+  <div class="scroll-indicator"></div>
+</section>
+
+<!-- ================= PAIN ================= -->
+<section class="pain">
+  <div class="container">
+    <span class="section-kicker">הבעיה</span>
+    <h2 class="section-title">הסיפורים <span class="gold">חוזרים על עצמם.</span></h2>
+    <p class="section-lead">אני רואה את זה כל יום אצל בעלות עסקים שמגיעות אלי. 20 שנה בתחום מלמדות שהכאבים הם תמיד אותם כאבים.</p>
+
+    <div class="pain-list">
+      <div class="pain-item reveal">
+        <span class="icon">💸</span>
+        <span class="text">מכרת ב-80 אלף החודש. שילמת משכורות, ספקים, מע"מ, הוצאות - ובסוף החודש יש בבנק 3,000 ₪ ואת לא מבינה איפה הלך הכסף.</span>
+      </div>
+
+      <div class="pain-item reveal">
+        <span class="icon">📉</span>
+        <span class="text">הדוח של רואה החשבון מראה שהעסק רווחי - אבל את לא מצליחה להוציא משכורת סבירה לעצמך. משהו לא מסתדר והוא לא יודע להסביר לך.</span>
+      </div>
+
+      <div class="pain-item reveal">
+        <span class="icon">🧾</span>
+        <span class="text">אין לך מושג כמה את חייבת למע"מ בחודש הבא. את מקווה שזה "יסתדר". זה לא מסתדר. זה נצבר.</span>
+      </div>
+
+      <div class="pain-item reveal">
+        <span class="icon">🤔</span>
+        <span class="text">את רוצה למשוך דיבידנד - אבל אין לך מושג מתי, כמה, ולמה. ורואה החשבון אומר "תדברי עם היועץ המס", והיועץ אומר "תדברי עם רואה החשבון".</span>
+      </div>
+
+      <div class="pain-item reveal">
+        <span class="icon">😩</span>
+        <span class="text">שילמת מס הכנסה ש"נפל עלייך" בסוף השנה. בפעם הבאה שילמת מקדמות יותר גדולות. בפעם הבאה פחות. אין לך תחזית אמיתית.</span>
+      </div>
+
+      <div class="pain-item reveal">
+        <span class="icon">⚠️</span>
+        <span class="text">את עובדת שבוע עבודה של 60 שעות, ומסתכלת על מישהי שעובדת 30 ומרוויחה יותר ממך. משהו במודל של העסק שלך שבור - את רק לא יודעת מה.</span>
+      </div>
+    </div>
+
+    <div class="pain-conclusion reveal">
+      <p>
+        אחת מהן <span class="gold">נשמעת מוכרת?</span><br>
+        זה לא מקרה. זה חוסר תמונת מצב.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SOLUTION ================= -->
+<section class="solution" id="solution">
+  <div class="container">
+    <div class="solution-hero">
+      <span class="section-kicker">הפתרון</span>
+      <h2 class="name">
+        CFO
+        <span class="gold">על השולחן</span>
+      </h2>
+      <p class="tagline">
+        שבוע שבסופו את לא מנחשת יותר. את יודעת.
+      </p>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <div class="timeline-dot">1</div>
+        <div class="timeline-content">
+          <div class="when">יום 1 · פגישת אבחון</div>
+          <h3>שעה של שיחה אמיתית</h3>
+          <p>אני מכירה אותך, את העסק, ואת המספרים. את מספרת לי מה כואב, מה מטריד אותך, ומה לא ברור. אני שואלת את השאלות הלא נוחות - ומקבלת את כל הדוחות, הכרטסות, והנתונים.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot">2</div>
+        <div class="timeline-content">
+          <div class="when">ימים 2-5 · עבודת עומק</div>
+          <h3>אני צוללת לתוך הדוחות שלך</h3>
+          <p>קוראת את דוח רווח והפסד, מפרקת את המאזן, סורקת את הכרטסות, מנתחת את דפוסי ההוצאות, מזהה את הדגלים האדומים. בונה לך תזרים אמיתי ל-12 חודשים - לא תחזית על בסיס ניחוש. תזרים מבוסס על הנתונים האמיתיים שלך, עם חודשים אדומים מסומנים מראש, תקציב, נקודת איזון, תוכנית מיסוי.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot">3</div>
+        <div class="timeline-content">
+          <div class="when">יום 6 · פגישת סיכום</div>
+          <h3>את מקבלת תמונת מצב מלאה</h3>
+          <p>שעה של פגישה שבסופה יש לך: הבנה של איך באמת נראה העסק שלך, רשימה של מה לעשות ב-30, 90, ו-365 הימים הקרובים, ושני מסמכים - PDF מעוצב וקובץ אקסל חי שימשיך לעבוד איתך.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DELIVERABLES ================= -->
+<section class="deliverables" id="deliverables">
+  <div class="container">
+    <span class="section-kicker" style="color: var(--gold);">מה מקבלים</span>
+    <h2 class="section-title">לא רק שיחה. <span class="gold">כלים.</span></h2>
+    <p class="section-lead">אני לא יועצת שמדברת גדול ונעלמת. את יוצאת מהתהליך עם נכסים שאת ממשיכה להשתמש בהם.</p>
+
+    <div class="deliverables-grid">
+      <div class="deliverable reveal">
+        <div class="num">01</div>
+        <h4>דוח ניתוח פיננסי</h4>
+        <p>PDF מעוצב בעשרות עמודים. תמונת מצב, דגלים אדומים, המלצות קונקרטיות, ותוכנית פעולה ברורה - לקראת.</p>
+      </div>
+
+      <div class="deliverable reveal">
+        <div class="num">02</div>
+        <h4>תזרים מזומנים ל-12 חודשים</h4>
+        <p>לא תחזית על חשבון ניחוש. תזרים מבוסס על הנתונים האמיתיים שלך, עם חודשים אדומים מסומנים מראש.</p>
+      </div>
+
+      <div class="deliverable reveal">
+        <div class="num">03</div>
+        <h4>תקציב שנתי</h4>
+        <p>מסגרת הוצאות ברורה, עם מעקב "מתוכנן מול בפועל". תדעי בדיוק מתי את חורגת ומאיפה.</p>
+      </div>
+
+      <div class="deliverable reveal">
+        <div class="num">04</div>
+        <h4>נקודת איזון</h4>
+        <p>כמה את חייבת למכור כל חודש כדי לא להפסיד? זה המספר הכי חשוב בעסק שלך. בסוף התהליך את יודעת אותו בעל פה.</p>
+      </div>
+
+      <div class="deliverable reveal">
+        <div class="num">05</div>
+        <h4>תוכנית מיסוי</h4>
+        <p>חישוב אמיתי של מס הכנסה, ביטוח לאומי, מע"מ, ודיבידנד - לפי המדרגות העדכניות. כולל המלצות לחיסכון.</p>
+      </div>
+
+      <div class="deliverable reveal">
+        <div class="num">06</div>
+        <h4>קובץ אקסל חי</h4>
+        <p>תרחישי "מה אם" להעלאת מחירים, קיצוץ הוצאות, גידול במכירות. מעקב מע"מ אוטומטי. KPIs שמתעדכנים בלחיצה.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FIT ================= -->
+<section class="fit">
+  <div class="container">
+    <span class="section-kicker">למי זה</span>
+    <h2 class="section-title">אני לא לוקחת <span class="gold">כל אחת.</span></h2>
+    <p class="section-lead">זה לא מוצר לעסק שרק מתחיל. זה כלי ניהול רציני לבעלות עסקים שכבר יש להן מה לנהל.</p>
+
+    <div class="fit-grid">
+      <div class="fit-card yes reveal">
+        <h3>מתאים לך אם</h3>
+        <ul>
+          <li>המחזור השנתי שלך הוא <strong>600,000 ₪ ומעלה</strong></li>
+          <li>את בעלת עסק <strong>לפחות שנתיים</strong> ויש לך היסטוריה של מספרים</li>
+          <li>יש לך רואה חשבון / מנה"ח שעושה את הדיווחים - אבל <strong>לא את הניהול</strong></li>
+          <li>את מוכנה להסתכל על המציאות בעיניים, <strong>גם אם היא לא נעימה</strong></li>
+          <li>את רוצה תכל'ס - לא סלוגנים וחזון</li>
+        </ul>
+      </div>
+
+      <div class="fit-card no reveal">
+        <h3>לא מתאים לך אם</h3>
+        <ul>
+          <li>את רק בתחילת הדרך (<strong>מתחת ל-600K</strong>) - יש לי קורס יותר מתאים בשבילך</li>
+          <li>את מחפשת <strong>ייעוץ שיווקי או מיתוג</strong> - זה לא אני</li>
+          <li>את מחפשת <strong>מישהו שיאמר לך שאת נהדרת</strong> - אני אגיד לך את האמת</li>
+          <li>את לא מוכנה לעבוד על הנתונים - אני לא <strong>פותרת בלי שיתוף פעולה שלך</strong></li>
+          <li>את מצפה שכל בעיה תיפתר בפגישה אחת - זה תהליך</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT EINAV ================= -->
+<section class="about">
+  <div class="container">
+    <span class="section-kicker">מי אני</span>
+    <h2 class="section-title">החברה <span class="gold">שאומרת את האמת.</span></h2>
+
+    <div class="about-grid">
+      <div class="about-visual reveal">
+        <div class="initials">HF</div>
+      </div>
+
+      <div class="about-text">
+        <p class="intro">
+          אני עינב הירשהורן. כלכלנית וחשבונאית בכירה - מדופלמת מטעם לשכת רואי החשבון, עם תואר שני במימון ומעל 20 שנה בעבודה עם עשרות בעלי עסקים.
+        </p>
+
+        <p>
+          הגעתי לתחום כמעט במקרה - הייתי קצינה בצבא, ואחות של האקס שלי הייתה מנה"ח ראשית שהצמידה אותי אליה. מאז לא עזבתי.
+        </p>
+
+        <p>
+          עברתי תפקידי CFO במספר חברות, ניהלתי תקציבים של מיליונים, וראיתי מבפנים איך החלטות פיננסיות שגויות יכולות להרוס עסק מוצלח. היום אני לוקחת את הניסיון הזה ומגישה אותו לבעלות עסקים קטנים ובינוניים - בלי הבירוקרטיה של חברה גדולה.
+        </p>
+
+        <p>
+          <strong>אני לא יועצת שתגיד לך מה את רוצה לשמוע.</strong> אני זו שתגיד לך מה את צריכה לשמוע. יש לי מוניטין של לקוחות שאומרים לי: "אף אחד אף פעם לא אמר לי את זה". טוב - כי זה המקצוע שלי, לומר.
+        </p>
+
+        <div class="about-credentials">
+          <div class="credential">
+            <div class="num">20+</div>
+            <div class="label">שנים בתחום</div>
+          </div>
+          <div class="credential">
+            <div class="num">MA</div>
+            <div class="label">תואר שני במימון</div>
+          </div>
+          <div class="credential">
+            <div class="num">מאות</div>
+            <div class="label">לקוחות עסקיים מרוצים</div>
+          </div>
+          <div class="credential">
+            <div class="num">60K+</div>
+            <div class="label">עוקבים ברשתות החברתיות</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= INVESTMENT ================= -->
+<section class="investment" id="cta">
+  <div class="container">
+    <span class="section-kicker">ההשקעה</span>
+    <h2 class="section-title">7,900 ₪. <span class="gold">חד פעמי.</span></h2>
+    <p class="section-lead" style="margin: 0 auto;">לא מנוי. לא רטיינר. לא פתיחה של יחסים שאת לא בטוחה מה יקרה בהם. חבילה אחת, מחיר אחד, תוצאה מוגדרת.</p>
+
+    <div class="price-card">
+      <div class="price-amount"><span class="currency">₪</span>7,900</div>
+      <div class="price-label">חבילה מלאה · חד פעמית</div>
+
+      <div class="price-includes">
+        <div class="title">מה כלול במחיר:</div>
+        <ul>
+          <li>פגישת אבחון בת שעה</li>
+          <li>4 ימי עבודת עומק על הדוחות שלך</li>
+          <li>פגישת סיכום בת שעה</li>
+          <li>דוח PDF מעוצב עם כל הממצאים והמלצות</li>
+          <li>קובץ אקסל חי: תזרים, תקציב, נקודת איזון, מעקב מע"מ, תרחישים</li>
+          <li>תוכנית פעולה עם צעדים ברורים ל-30/90/365 ימים</li>
+        </ul>
+      </div>
+
+      <a href="https://wa.me/972542885701?text=%D7%94%D7%99%D7%99%20%D7%A2%D7%99%D7%A0%D7%91%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%93%D7%A3%20%D7%94%D7%A0%D7%97%D7%99%D7%AA%D7%94%20%D7%A9%D7%9C%20CFO%20%D7%A2%D7%9C%20%D7%94%D7%A9%D7%95%D7%9C%D7%97%D7%9F%20%D7%95%D7%90%D7%A0%D7%99%20%D7%A8%D7%95%D7%A6%D7%94%20%D7%9C%D7%93%D7%91%D7%A8" target="_blank" rel="noopener" class="cta cta-primary cta-whatsapp" data-whatsapp style="width: 100%; text-align: center;">
+        <svg class="wa-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.297-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+        </svg>
+        יאללה, קבעי לי פגישה
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="faq">
+  <div class="container">
+    <span class="section-kicker">שאלות נפוצות</span>
+    <h2 class="section-title">מה ש<span class="gold">שואלים אותי</span> הכי הרבה</h2>
+
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary class="faq-q">איך זה שונה מיועץ עסקי רגיל?</summary>
+        <div class="faq-a">
+          יועצים עסקיים נותנים לך מילים - "ללכת על חזון", "להוסיף ערך ללקוח". אני נותנת לך מספרים. אני כלכלנית וחשבונאית בכירה, מדופלמת מטעם לשכת רואי החשבון, עם תואר שני במימון ו-20 שנות ניסיון בניתוח דוחות אמיתיים. את יוצאת מהתהליך עם מסמכים קונקרטיים: תזרים, תקציב, נקודת איזון. לא סיפורים.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">זה מחליף את רואה החשבון שלי?</summary>
+        <div class="faq-a">
+          לא. רואה החשבון שלך עושה את החובה - הדיווחים לרשויות, הנהלת החשבונות, הדוחות הכספיים. אני עושה את מה שרוב רואי החשבון לא מגיעים אליו: ניהול פיננסי אקטיבי, תזרים מזומנים, תכנון מס, והתאמה של המספרים לקבלת החלטות. אני לצידו, לא במקומו.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">המחיר גבוה לי כרגע. יש גרסה זולה יותר?</summary>
+        <div class="faq-a">
+          אם את רואה את זה כהוצאה - אולי זה לא הזמן הנכון. אם את רואה את זה כהשקעה, ראי איזה חיסכון את יכולה לייצר מניתוח אמיתי של הדוחות, מתכנון מיסוי נכון, או מזיהוי פער שלא ראית. בדרך כלל, ההחזר מגיע ברבעון הראשון. לחלופין - יש לי קורס דיגיטלי "CFO של עצמך" שהוא נקודת כניסה נגישה יותר.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">מה אם אחרי התהליך אני צריכה עוד עזרה?</summary>
+        <div class="faq-a">
+          המוצר הבסיסי הוא חד פעמי. בתום התהליך, אם יש התאמה, אני לפעמים לוקחת לקוחות ללווי שוטף ברמה של פגישה רבעונית לעדכונים. אבל זה לא מובטח מראש - את לא מחויבת לכלום, ואני לא מתחייבת לכלום. נחליט ביחד אם יש טעם.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">כמה זמן לוקח לקבוע פגישה?</summary>
+        <div class="faq-a">
+          השירות הזה לא ניתן במקביל לעוד 10 לקוחות. אני צריכה את כל המיקוד שלי על העסק שלך בזמן שאני מנתחת אותו. לכן - יש לי זמינות מוגבלת, ולפעמים רשימת המתנה. בפנייתך הראשונה אחזור אלייך תוך 48 שעות עם המועד הקרוב האפשרי.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">אני עוסק מורשה. כדאי לי לשקול מעבר לחברה בע"מ?</summary>
+        <div class="faq-a">
+          זו שאלה מצוינת - וזה בדיוק אחד הדברים שנבחן יחד בתהליך. המעבר לחברה בע"מ הופך להיות כדאי כלכלית בדרך כלל סביב מחזור של מיליון ש"ח ומעלה, אבל זה תלוי בהמון גורמים: המבנה המיסויי שלך, כמה את מושכת מהעסק, תוכניות עתידיות, ועוד. בפגישת הסיכום תקבלי ניתוח קונקרטי של האפשרות הזו עבורך, עם חישובים אמיתיים של החיסכון הצפוי (או החוסר בו).
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FINAL CTA ================= -->
+<section class="final-cta" id="contact">
+  <div class="container final-cta-content">
+    <h2 class="section-title">העסק שלך מגיע <span class="gold">לשיחה רצינית.</span></h2>
+    <p>אם הגעת עד לכאן, אני מנחשת שמשהו מתוך הטקסט הזה דיבר אליך. יאללה. תתחילי בצעד הראשון.</p>
+
+    <a href="https://wa.me/972542885701?text=%D7%94%D7%99%D7%99%20%D7%A2%D7%99%D7%A0%D7%91%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%93%D7%A3%20%D7%94%D7%A0%D7%97%D7%99%D7%AA%D7%94%20%D7%A9%D7%9C%20CFO%20%D7%A2%D7%9C%20%D7%94%D7%A9%D7%95%D7%9C%D7%97%D7%9F%20%D7%95%D7%90%D7%A0%D7%99%20%D7%A8%D7%95%D7%A6%D7%94%20%D7%9C%D7%93%D7%91%D7%A8" target="_blank" rel="noopener" class="cta cta-primary cta-whatsapp" data-whatsapp style="font-size: 18px; padding: 24px 56px;">
+      <svg class="wa-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.297-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+      </svg>
+      דברי איתי עכשיו
+    </a>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container">
+    <div class="brand">הירשהורן פיננסים</div>
+    <p>עינב הירשהורן · כלכלנית וחשבונאית בכירה · בעלת הירשהורן פיננסים בע"מ</p>
+    <p style="margin-top: 8px;">© 2026 · כל הזכויות שמורות</p>
+  </div>
+</footer>
+
+<script>
+// Reveal on scroll
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('in-view');
+    }
+  });
+}, { threshold: 0.15 });
+
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// WhatsApp Smart Link - Detects mobile vs desktop
+// On mobile: opens WhatsApp app directly via whatsapp:// scheme
+// On desktop: opens WhatsApp Web in new tab
+(function() {
+  const isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+  const waLinks = document.querySelectorAll('[data-whatsapp]');
+
+  waLinks.forEach(link => {
+    if (isMobile) {
+      // Convert wa.me link to whatsapp:// scheme for direct app opening
+      const url = new URL(link.href);
+      const phone = url.pathname.replace('/', '');
+      const text = url.searchParams.get('text') || '';
+      link.href = `whatsapp://send?phone=${phone}&text=${encodeURIComponent(text)}`;
+    }
+  });
+})();
+</script>
+
+</body>
+</html>
