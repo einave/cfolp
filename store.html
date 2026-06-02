@@ -1,0 +1,1368 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ספרים דיגיטליים | הירשהורן פיננסים</title>
+<meta name="description" content="ספרים פיננסיים קצרים ומרתקים. ידע של 20 שנה במחיר של קפה. הורדה מיידית. בעברית ובאנגלית.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800;900&family=Frank+Ruhl+Libre:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --navy: #1F3A5F;
+  --navy-dark: #152740;
+  --navy-deep: #0D1A2E;
+  --gold: #C9A961;
+  --gold-light: #E6D49E;
+  --gold-dark: #A68A44;
+  --cream: #F4F1EC;
+  --cream-dark: #E8E2D6;
+  --cream-deep: #DDD5C4;
+  --white: #FEFDFB;
+  --black: #0A0A0A;
+  --gray: #6B6B6B;
+  --gray-light: #A8A8A8;
+  --green: #2E7D32;
+  --red: #C62828;
+  --purple: #3D1A6E;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Heebo', sans-serif;
+  color: var(--navy);
+  background: var(--cream);
+  line-height: 1.6;
+  font-size: 16px;
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ========== NAV ========== */
+.store-nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--navy-deep);
+  border-bottom: 1px solid rgba(201,169,97,0.2);
+  padding: 14px 0;
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.nav-brand {
+  font-family: 'Frank Ruhl Libre', serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--gold);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.nav-center {
+  display: flex;
+  gap: 24px;
+}
+
+.nav-link {
+  font-size: 13px;
+  color: var(--gold-light);
+  text-decoration: none;
+  opacity: 0.7;
+  transition: opacity 0.2s, color 0.2s;
+  letter-spacing: 0.5px;
+}
+
+.nav-link:hover { opacity: 1; color: var(--gold); }
+
+.nav-back {
+  font-size: 13px;
+  color: var(--gold-light);
+  text-decoration: none;
+  opacity: 0.7;
+  transition: opacity 0.2s, color 0.2s;
+  white-space: nowrap;
+}
+
+.nav-back:hover { opacity: 1; color: var(--gold); }
+
+/* ========== HERO ========== */
+.store-hero {
+  background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy) 60%, var(--navy-dark) 100%);
+  color: var(--white);
+  padding: 100px 0 80px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.store-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(201,169,97,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(201,169,97,0.04) 1px, transparent 1px);
+  background-size: 60px 60px;
+  mask-image: radial-gradient(ellipse at center, black 40%, transparent 75%);
+}
+
+.store-hero::after {
+  content: '';
+  position: absolute;
+  top: -100px;
+  left: -100px;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(201,169,97,0.1) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+.store-hero-content { position: relative; z-index: 2; }
+
+.hero-eyebrow {
+  display: inline-block;
+  font-size: 11px;
+  letter-spacing: 5px;
+  color: var(--gold);
+  text-transform: uppercase;
+  font-weight: 700;
+  margin-bottom: 28px;
+  padding: 8px 20px;
+  border: 1px solid rgba(201,169,97,0.35);
+  border-radius: 100px;
+}
+
+.hero-h1 {
+  font-family: 'Frank Ruhl Libre', serif;
+  font-size: clamp(44px, 8vw, 96px);
+  font-weight: 900;
+  line-height: 1;
+  margin-bottom: 24px;
+  color: var(--white);
+}
+
+.hero-h1 .gold { color: var(--gold); font-style: italic; }
+
+.hero-lead {
+  font-size: clamp(17px, 2.2vw, 21px);
+  color: var(--gold-light);
+  max-width: 600px;
+  margin: 0 auto 44px;
+  line-height: 1.65;
+  font-weight: 300;
+}
+
+.hero-cta-row {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* ========== TRUST BAR ========== */
+.trust-bar {
+  background: var(--navy-dark);
+  padding: 18px 0;
+  border-bottom: 1px solid rgba(201,169,97,0.12);
+}
+
+.trust-items {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.trust-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--gold-light);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.trust-item strong { color: var(--gold); }
+
+/* ========== CTA BUTTONS ========== */
+.cta {
+  display: inline-block;
+  padding: 16px 36px;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+.cta-primary {
+  background: var(--gold);
+  color: var(--navy-deep);
+  border-color: var(--gold);
+}
+
+.cta-primary:hover {
+  background: var(--gold-light);
+  border-color: var(--gold-light);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(201,169,97,0.4);
+}
+
+.cta-ghost {
+  background: transparent;
+  color: var(--gold-light);
+  border-color: rgba(201,169,97,0.3);
+}
+
+.cta-ghost:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+.cta-buy {
+  background: var(--gold);
+  color: var(--navy-deep);
+  border-color: var(--gold);
+  padding: 18px 44px;
+  font-size: 16px;
+}
+
+.cta-buy:hover {
+  background: var(--gold-light);
+  border-color: var(--gold-light);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(201,169,97,0.45);
+}
+
+/* ========== SECTION BASE ========== */
+section { padding: 96px 0; }
+
+.section-kicker {
+  display: inline-block;
+  font-size: 11px;
+  letter-spacing: 5px;
+  color: var(--gold-dark);
+  text-transform: uppercase;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.section-title {
+  font-family: 'Frank Ruhl Libre', serif;
+  font-size: clamp(34px, 5vw, 58px);
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 56px;
+  color: var(--navy-deep);
+}
+
+.section-title .gold { color: var(--gold-dark); font-style: italic; }
+
+/* ========== CSS BOOK COVER ========== */
+.book-cover-col {
+  flex-shrink: 0;
+  position: relative;
+  padding: 8px 16px 8px 0;
+}
+
+.book-visual {
+  width: 148px;
+  height: 208px;
+  background: linear-gradient(160deg, var(--navy-deep) 0%, var(--navy) 50%, var(--navy-dark) 100%);
+  border-radius: 3px 8px 8px 3px;
+  box-shadow:
+    -7px 5px 0 var(--navy-deep),
+    -14px 10px 0 rgba(0,0,0,0.18),
+    0 24px 48px rgba(0,0,0,0.35);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 14px;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.35s ease;
+  cursor: default;
+  text-align: center;
+}
+
+.book-visual:hover { transform: translateY(-5px) rotate(1.5deg); }
+
+.book-visual::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(rgba(201,169,97,0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(201,169,97,0.07) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+.book-bar {
+  width: 100%;
+  height: 3px;
+  background: var(--gold);
+  border-radius: 2px;
+  position: relative;
+  z-index: 2;
+  flex-shrink: 0;
+}
+
+.book-title-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 0;
+  position: relative;
+  z-index: 2;
+  gap: 8px;
+}
+
+.book-cover-title {
+  font-family: 'Frank Ruhl Libre', serif;
+  font-size: 17px;
+  font-weight: 900;
+  color: var(--white);
+  line-height: 1.2;
+}
+
+.book-cover-sub {
+  font-size: 8px;
+  color: var(--gold-light);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  opacity: 0.8;
+  line-height: 1.4;
+}
+
+.book-cover-author {
+  font-size: 9px;
+  color: var(--gold);
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  position: relative;
+  z-index: 2;
+  flex-shrink: 0;
+}
+
+.book-badge {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: var(--gold);
+  color: var(--navy-deep);
+  font-size: 9px;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 0 8px 0 8px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  box-shadow: 0 2px 8px rgba(201,169,97,0.4);
+}
+
+/* ========== BOOK CARD ========== */
+.book-card {
+  display: flex;
+  gap: 44px;
+  align-items: flex-start;
+  background: var(--white);
+  border-radius: 12px;
+  padding: 40px;
+  margin-bottom: 28px;
+  box-shadow: 0 4px 30px rgba(31,58,95,0.07);
+  border: 1px solid var(--cream-dark);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.book-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+  background: linear-gradient(to left, var(--gold-dark), var(--gold), var(--gold-light), var(--gold), var(--gold-dark));
+}
+
+.book-card:hover {
+  box-shadow: 0 12px 50px rgba(31,58,95,0.13);
+  transform: translateY(-3px);
+}
+
+/* ========== BOOK INFO ========== */
+.book-info { flex: 1; min-width: 0; }
+
+.book-lang-tag {
+  display: inline-block;
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: var(--gold-dark);
+  text-transform: uppercase;
+  font-weight: 700;
+  margin-bottom: 12px;
+  padding: 4px 12px;
+  border: 1px solid var(--cream-deep);
+  border-radius: 100px;
+  background: var(--cream);
+}
+
+.book-name {
+  font-family: 'Frank Ruhl Libre', serif;
+  font-size: clamp(24px, 3.5vw, 36px);
+  font-weight: 900;
+  color: var(--navy-deep);
+  line-height: 1.15;
+  margin-bottom: 10px;
+}
+
+.book-tagline {
+  font-size: 17px;
+  color: var(--navy);
+  font-weight: 400;
+  margin-bottom: 18px;
+  line-height: 1.5;
+  padding-right: 16px;
+  border-right: 3px solid var(--gold);
+}
+
+.book-pitch {
+  font-size: 15px;
+  color: var(--gray);
+  line-height: 1.8;
+  margin-bottom: 24px;
+}
+
+/* Book learns */
+.book-learns {
+  background: var(--cream);
+  border-radius: 8px;
+  padding: 18px 22px;
+  margin-bottom: 24px;
+}
+
+.learns-title {
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--gold-dark);
+  margin-bottom: 12px;
+}
+
+.learns-list {
+  list-style: none;
+}
+
+.learns-list li {
+  padding: 7px 28px 7px 0;
+  position: relative;
+  font-size: 14px;
+  color: var(--navy);
+  border-bottom: 1px solid var(--cream-dark);
+  line-height: 1.5;
+}
+
+.learns-list li:last-child { border-bottom: none; }
+
+.learns-list li::before {
+  content: '✓';
+  position: absolute;
+  right: 0;
+  color: var(--gold-dark);
+  font-weight: 900;
+  font-size: 13px;
+  top: 8px;
+}
+
+/* Book meta */
+.book-meta {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+}
+
+.meta-chip {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  color: var(--gray);
+  background: var(--cream);
+  padding: 4px 12px;
+  border-radius: 100px;
+  border: 1px solid var(--cream-dark);
+}
+
+/* Book purchase row */
+.book-purchase {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.price-block {}
+
+.price-was {
+  font-size: 13px;
+  color: var(--gray-light);
+  text-decoration: line-through;
+  line-height: 1;
+  margin-bottom: 2px;
+}
+
+.price-now {
+  font-family: 'Frank Ruhl Libre', serif;
+  font-size: 52px;
+  font-weight: 900;
+  color: var(--navy-deep);
+  line-height: 1;
+}
+
+.price-currency {
+  font-size: 26px;
+  color: var(--gold-dark);
+  vertical-align: super;
+}
+
+.price-type {
+  font-size: 11px;
+  color: var(--gray);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+
+/* Trust row */
+.book-trust {
+  display: flex;
+  gap: 18px;
+  margin-top: 14px;
+  flex-wrap: wrap;
+}
+
+.trust-chip {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  color: var(--gray);
+}
+
+.trust-chip .chk { color: var(--green); font-weight: 900; font-size: 13px; }
+
+/* ========== HEBREW BOOKS SECTION ========== */
+.he-books { background: var(--cream); }
+
+/* ========== LANG DIVIDER ========== */
+.lang-divider {
+  background: var(--navy);
+  padding: 64px 0;
+  text-align: center;
+  color: var(--white);
+  position: relative;
+  overflow: hidden;
+}
+
+.lang-divider::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(201,169,97,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(201,169,97,0.04) 1px, transparent 1px);
+  background-size: 50px 50px;
+  mask-image: radial-gradient(ellipse at center, black 40%, transparent 80%);
+}
+
+.lang-divider-inner { position: relative; z-index: 2; }
+
+.lang-divider-eyebrow {
+  font-size: 11px;
+  letter-spacing: 5px;
+  color: var(--gold);
+  text-transform: uppercase;
+  font-weight: 700;
+  margin-bottom: 14px;
+  display: block;
+}
+
+.lang-divider-title {
+  font-family: 'Frank Ruhl Libre', serif;
+  font-size: clamp(30px, 5vw, 52px);
+  font-weight: 900;
+  color: var(--white);
+  line-height: 1.1;
+}
+
+.lang-divider-title em { color: var(--gold); font-style: italic; }
+
+/* ========== ENGLISH BOOKS SECTION ========== */
+.en-books {
+  background: var(--white);
+  direction: ltr;
+}
+
+.en-books .section-title { text-align: left; }
+.en-books .section-kicker { text-align: left; display: block; }
+
+.en-books .book-card {
+  direction: ltr;
+  text-align: left;
+}
+
+.en-books .book-cover-col {
+  padding: 8px 0 8px 16px;
+}
+
+.en-books .book-visual {
+  border-radius: 8px 3px 3px 8px;
+  box-shadow:
+    7px 5px 0 var(--navy-deep),
+    14px 10px 0 rgba(0,0,0,0.18),
+    0 24px 48px rgba(0,0,0,0.35);
+}
+
+.en-books .book-visual:hover { transform: translateY(-5px) rotate(-1.5deg); }
+
+.en-books .book-tagline {
+  border-right: none;
+  border-left: 3px solid var(--gold);
+  padding-right: 0;
+  padding-left: 16px;
+}
+
+.en-books .book-badge {
+  border-radius: 8px 0 8px 0;
+  right: auto;
+  left: 0;
+}
+
+.en-books .learns-list li {
+  padding: 7px 0 7px 28px;
+  padding-right: 0;
+}
+
+.en-books .learns-list li::before {
+  right: auto;
+  left: 0;
+}
+
+/* ========== AUTHOR STRIP ========== */
+.author-strip {
+  background: var(--navy-deep);
+  color: var(--white);
+  padding: 80px 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.author-strip::before {
+  content: '';
+  position: absolute;
+  top: -80px;
+  right: -80px;
+  width: 350px;
+  height: 350px;
+  background: radial-gradient(circle, rgba(201,169,97,0.1) 0%, transparent 70%);
+}
+
+.author-strip-content { position: relative; z-index: 2; }
+
+.author-eyebrow {
+  font-size: 11px;
+  letter-spacing: 5px;
+  color: var(--gold);
+  text-transform: uppercase;
+  font-weight: 700;
+  margin-bottom: 20px;
+  display: block;
+}
+
+.author-name {
+  font-family: 'Frank Ruhl Libre', serif;
+  font-size: clamp(34px, 5vw, 58px);
+  font-weight: 900;
+  color: var(--white);
+  margin-bottom: 20px;
+  line-height: 1;
+}
+
+.author-bio {
+  font-size: 18px;
+  color: var(--gold-light);
+  max-width: 620px;
+  margin: 0 auto 44px;
+  line-height: 1.75;
+  font-weight: 300;
+}
+
+.author-stats {
+  display: flex;
+  justify-content: center;
+  gap: 56px;
+  flex-wrap: wrap;
+}
+
+.author-stat .stat-num {
+  font-family: 'Frank Ruhl Libre', serif;
+  font-size: 44px;
+  font-weight: 900;
+  color: var(--gold);
+  line-height: 1;
+  margin-bottom: 6px;
+}
+
+.author-stat .stat-label {
+  font-size: 11px;
+  color: var(--gold-light);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  opacity: 0.8;
+}
+
+/* ========== GUARANTEE ========== */
+.guarantee-section {
+  background: var(--cream);
+  padding: 80px 0;
+}
+
+.guarantee-card {
+  max-width: 580px;
+  margin: 0 auto;
+  background: var(--white);
+  border-radius: 12px;
+  padding: 52px 44px;
+  box-shadow: 0 8px 40px rgba(31,58,95,0.09);
+  border: 2px solid rgba(201,169,97,0.4);
+  text-align: center;
+}
+
+.guarantee-icon { font-size: 52px; margin-bottom: 16px; }
+
+.guarantee-title {
+  font-family: 'Frank Ruhl Libre', serif;
+  font-size: 32px;
+  font-weight: 900;
+  color: var(--navy-deep);
+  margin-bottom: 16px;
+}
+
+.guarantee-text {
+  font-size: 16px;
+  color: var(--navy);
+  line-height: 1.75;
+  margin-bottom: 24px;
+}
+
+.guarantee-badge {
+  display: inline-block;
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: var(--gold-dark);
+  text-transform: uppercase;
+  font-weight: 700;
+  padding: 6px 18px;
+  border: 1px solid var(--gold-dark);
+  border-radius: 100px;
+}
+
+/* ========== FAQ ========== */
+.store-faq { background: var(--white); }
+
+.faq-list { max-width: 800px; }
+
+.faq-item { border-bottom: 1px solid var(--cream-dark); }
+
+.faq-q {
+  font-family: 'Frank Ruhl Libre', serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--navy-deep);
+  cursor: pointer;
+  list-style: none;
+  padding: 22px 0 22px 36px;
+  position: relative;
+  transition: color 0.2s;
+}
+
+.faq-q::-webkit-details-marker { display: none; }
+
+.faq-q::before {
+  content: '+';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 28px;
+  height: 28px;
+  background: var(--cream);
+  color: var(--navy-deep);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 400;
+  transition: all 0.3s ease;
+}
+
+details[open] .faq-q::before {
+  content: '−';
+  background: var(--gold);
+  color: var(--white);
+}
+
+.faq-q:hover { color: var(--gold-dark); }
+
+.faq-a {
+  font-size: 15px;
+  color: var(--navy);
+  line-height: 1.8;
+  padding: 0 0 22px 0;
+}
+
+/* ========== FOOTER ========== */
+footer {
+  background: var(--navy-deep);
+  color: var(--gold-light);
+  padding: 40px 0;
+  text-align: center;
+  border-top: 1px solid rgba(201,169,97,0.2);
+}
+
+.footer-brand {
+  font-family: 'Frank Ruhl Libre', serif;
+  font-size: 20px;
+  color: var(--gold);
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.footer-text {
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+.footer-back {
+  margin-top: 16px;
+}
+
+.footer-back a {
+  color: var(--gold-light);
+  text-decoration: none;
+  font-size: 13px;
+  opacity: 0.7;
+  transition: opacity 0.2s;
+}
+
+.footer-back a:hover { opacity: 1; color: var(--gold); }
+
+/* ========== ANIMATIONS ========== */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.75s ease, transform 0.75s ease;
+}
+
+.reveal.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 760px) {
+  section { padding: 64px 0; }
+
+  .book-card {
+    flex-direction: column;
+    gap: 28px;
+    padding: 28px 22px;
+  }
+
+  .book-cover-col {
+    display: flex;
+    justify-content: center;
+    padding: 0;
+  }
+
+  .en-books .book-cover-col { padding: 0; }
+
+  .trust-items { gap: 18px; }
+
+  .nav-center { display: none; }
+
+  .author-stats { gap: 36px; }
+
+  .guarantee-card { padding: 36px 24px; }
+}
+
+@media (max-width: 480px) {
+  .hero-h1 { line-height: 1.05; }
+  .book-purchase { flex-direction: column; align-items: flex-start; }
+}
+</style>
+</head>
+<body>
+
+<!-- ========== NAV ========== -->
+<nav class="store-nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-brand">הירשהורן פיננסים</a>
+    <div class="nav-center">
+      <a href="#hebrew-books" class="nav-link">ספרים בעברית</a>
+      <a href="#english-books" class="nav-link">English Books</a>
+    </div>
+    <a href="index.html" class="nav-back">← חזרה לאתר הראשי</a>
+  </div>
+</nav>
+
+<!-- ========== HERO ========== -->
+<section class="store-hero">
+  <div class="container store-hero-content">
+    <span class="hero-eyebrow">ספרייה דיגיטלית · הורדה מיידית</span>
+
+    <h1 class="hero-h1">
+      ידע של 20 שנה.<br>
+      <span class="gold">מחיר של קפה.</span>
+    </h1>
+
+    <p class="hero-lead">
+      ספרים פיננסיים קצרים ומרתקים - כאלה שאי אפשר להפסיק לקרוא.<br>
+      בעברית לישראל. באנגלית לעולם.
+    </p>
+
+    <div class="hero-cta-row">
+      <a href="#hebrew-books" class="cta cta-primary">ספרים בעברית ↓</a>
+      <a href="#english-books" class="cta cta-ghost">English Books ↓</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== TRUST BAR ========== -->
+<div class="trust-bar">
+  <div class="container">
+    <div class="trust-items">
+      <div class="trust-item">⚡ <strong>הורדה מיידית</strong> לאחר תשלום</div>
+      <div class="trust-item">📄 פורמט <strong>PDF</strong> · כל מכשיר</div>
+      <div class="trust-item">🔒 תשלום מאובטח דרך <strong>Gumroad</strong></div>
+      <div class="trust-item">♾️ <strong>גישה לצמיתות</strong> · ללא מנוי</div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== HEBREW BOOKS ========== -->
+<section class="he-books" id="hebrew-books">
+  <div class="container">
+    <span class="section-kicker">ספרים בעברית</span>
+    <h2 class="section-title">ידע פיננסי <span class="gold">בשפה שלך.</span></h2>
+
+    <!-- BOOK 1: תזרים מזומנים -->
+    <div class="book-card reveal">
+      <div class="book-cover-col">
+        <div class="book-visual">
+          <div class="book-bar"></div>
+          <div class="book-title-area">
+            <div class="book-cover-title">תזרים<br>מזומנים</div>
+            <div class="book-cover-sub">המדריך המעשי</div>
+          </div>
+          <div class="book-cover-author">הירשהורן</div>
+          <div class="book-bar"></div>
+        </div>
+        <span class="book-badge">🔥 חם</span>
+      </div>
+
+      <div class="book-info">
+        <span class="book-lang-tag">🇮🇱 עברית · לבעלי עסקים</span>
+        <h3 class="book-name">תזרים מזומנים:<br>המדריך המעשי</h3>
+        <p class="book-tagline">כיצד לדעת בדיוק לאן הולך הכסף בעסק שלך</p>
+        <p class="book-pitch">
+          מכרת ב-80 אלף החודש. בסוף החודש יש לך 3,000 ₪ בבנק. זה לא גזרת גורל - זה חוסר ניהול תזרים. הספר הזה מסביר בשפה פשוטה מה זה תזרים מזומנים, למה הוא שונה מרווח, ואיך לנהל אותו גם בלי לדעת חשבונאות.
+        </p>
+
+        <div class="book-learns">
+          <div class="learns-title">מה תלמדי בספר</div>
+          <ul class="learns-list">
+            <li>ההבדל בין רווח לתזרים - ולמה עסק רווחי יכול לקרוס</li>
+            <li>איך לבנות תזרים ל-12 חודשים בבית, בלי להיות חשבונאי</li>
+            <li>5 דגלים אדומים שמסמנים בעיית תזרים לפני שהיא פוגעת בך</li>
+            <li>כיצד לנהל לקוחות שמאחרים בתשלום - מבלי לאבד אותם</li>
+          </ul>
+        </div>
+
+        <div class="book-meta">
+          <div class="meta-chip">📄 PDF</div>
+          <div class="meta-chip">📖 48 עמודים</div>
+          <div class="meta-chip">⏱ ~40 דקות קריאה</div>
+        </div>
+
+        <div class="book-purchase">
+          <div class="price-block">
+            <div class="price-was">₪49</div>
+            <div class="price-now"><span class="price-currency">₪</span>19</div>
+            <div class="price-type">חד פעמי · לצמיתות</div>
+          </div>
+          <!--
+            TODO: החלף את href בקישור ה-Gumroad האמיתי של הספר.
+            לדוגמה: href="https://hirschhorn.gumroad.com/l/tizrum"
+          -->
+          <a href="#" class="cta cta-buy" target="_blank" rel="noopener">
+            לרכישה מיידית ←
+          </a>
+        </div>
+
+        <div class="book-trust">
+          <div class="trust-chip"><span class="chk">✓</span> הורדה מיידית</div>
+          <div class="trust-chip"><span class="chk">✓</span> גישה לצמיתות</div>
+          <div class="trust-chip"><span class="chk">✓</span> תואם לכל מכשיר</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BOOK 2: חיסכון חכם -->
+    <div class="book-card reveal">
+      <div class="book-cover-col">
+        <div class="book-visual" style="background: linear-gradient(160deg, #1a0a2e 0%, var(--purple) 50%, #2a1050 100%);">
+          <div class="book-bar"></div>
+          <div class="book-title-area">
+            <div class="book-cover-title">חיסכון<br>חכם</div>
+            <div class="book-cover-sub">50 כללי הזהב</div>
+          </div>
+          <div class="book-cover-author">הירשהורן</div>
+          <div class="book-bar"></div>
+        </div>
+        <span class="book-badge" style="background: var(--navy);">⭐ חדש</span>
+      </div>
+
+      <div class="book-info">
+        <span class="book-lang-tag">🇮🇱 עברית · לחיסכון אישי</span>
+        <h3 class="book-name">חיסכון חכם:<br>50 כללי הזהב</h3>
+        <p class="book-tagline">הכללים שאנשים עשירים יודעים ואחרים לא</p>
+        <p class="book-pitch">
+          50 כלל. כל כלל - עמוד אחד. כל עמוד - פעולה שאפשר לבצע מחר. זה לא ספר תיאוריה על "להשקיע בעצמך". זה ספר של מספרים, הרגלים ומנגנונים שעובדים - גם אם אין לך הרבה מה לחסוך עכשיו.
+        </p>
+
+        <div class="book-learns">
+          <div class="learns-title">מה תלמדי בספר</div>
+          <ul class="learns-list">
+            <li>למה רוב האנשים לא מצליחים לחסוך - וזה לא בגלל שאין להם כסף</li>
+            <li>הכלל האחד שיכפיל את החיסכון שלך ב-18 חודשים (ולא, זה לא "להוציא פחות")</li>
+            <li>3 מוצרים פיננסיים שרוב האנשים קונים בטעות - ואיך להימנע מהם</li>
+            <li>תוכנית חיסכון שעובדת אפילו כשמרגישים שאין מה לחסוך</li>
+          </ul>
+        </div>
+
+        <div class="book-meta">
+          <div class="meta-chip">📄 PDF</div>
+          <div class="meta-chip">📖 62 עמודים</div>
+          <div class="meta-chip">⏱ ~45 דקות קריאה</div>
+        </div>
+
+        <div class="book-purchase">
+          <div class="price-block">
+            <div class="price-was">₪49</div>
+            <div class="price-now"><span class="price-currency">₪</span>19</div>
+            <div class="price-type">חד פעמי · לצמיתות</div>
+          </div>
+          <!--
+            TODO: החלף את href בקישור ה-Gumroad האמיתי של הספר.
+            לדוגמה: href="https://hirschhorn.gumroad.com/l/hisachon"
+          -->
+          <a href="#" class="cta cta-buy" target="_blank" rel="noopener">
+            לרכישה מיידית ←
+          </a>
+        </div>
+
+        <div class="book-trust">
+          <div class="trust-chip"><span class="chk">✓</span> הורדה מיידית</div>
+          <div class="trust-chip"><span class="chk">✓</span> גישה לצמיתות</div>
+          <div class="trust-chip"><span class="chk">✓</span> תואם לכל מכשיר</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ========== LANG DIVIDER ========== -->
+<div class="lang-divider">
+  <div class="container lang-divider-inner">
+    <span class="lang-divider-eyebrow">English Books</span>
+    <h2 class="lang-divider-title">
+      Financial knowledge,<br>
+      <em>worldwide.</em>
+    </h2>
+  </div>
+</div>
+
+<!-- ========== ENGLISH BOOKS ========== -->
+<section class="en-books" id="english-books">
+  <div class="container">
+    <span class="section-kicker" style="display:block;">English · Global Readers</span>
+    <h2 class="section-title" style="direction:ltr; text-align:left;">
+      Short books. <span class="gold">Real knowledge.</span>
+    </h2>
+
+    <!-- BOOK 3: Cashflow for Founders -->
+    <div class="book-card reveal">
+      <div class="book-cover-col">
+        <div class="book-visual" style="background: linear-gradient(160deg, #0a1a2e 0%, #1a3a5f 50%, #0d2040 100%);">
+          <div class="book-bar"></div>
+          <div class="book-title-area">
+            <div class="book-cover-title" style="font-size:14px; line-height:1.3;">Cashflow<br>for<br>Founders</div>
+            <div class="book-cover-sub">A founder's guide</div>
+          </div>
+          <div class="book-cover-author">Hirschhorn</div>
+          <div class="book-bar"></div>
+        </div>
+        <span class="book-badge">🌍 Global</span>
+      </div>
+
+      <div class="book-info" style="direction:ltr; text-align:left;">
+        <span class="book-lang-tag" style="direction:ltr;">🌍 English · For Startup Founders</span>
+        <h3 class="book-name" style="direction:ltr;">Cashflow for Founders</h3>
+        <p class="book-tagline">The short guide every founder must read before running out of money</p>
+        <p class="book-pitch">
+          70% of startups don't fail because of a bad product — they fail because they run out of cash. This guide teaches you how to read, build, and manage your cash flow in plain English. No accounting degree required.
+        </p>
+
+        <div class="book-learns" style="direction:ltr; text-align:left;">
+          <div class="learns-title">What you'll learn</div>
+          <ul class="learns-list" style="direction:ltr;">
+            <li>Why profit ≠ cash (and why this difference kills companies)</li>
+            <li>How to build a 12-month cash flow projection in one afternoon</li>
+            <li>The 3 levers that control your runway — and how to extend it</li>
+            <li>When to raise, when to cut, and when to just push harder</li>
+          </ul>
+        </div>
+
+        <div class="book-meta" style="direction:ltr;">
+          <div class="meta-chip">📄 PDF</div>
+          <div class="meta-chip">📖 44 pages</div>
+          <div class="meta-chip">⏱ ~30 min read</div>
+        </div>
+
+        <div class="book-purchase" style="direction:ltr;">
+          <div class="price-block">
+            <div class="price-was">$19</div>
+            <div class="price-now"><span class="price-currency">$</span>7</div>
+            <div class="price-type">one-time · yours forever</div>
+          </div>
+          <!--
+            TODO: Replace href with the actual Gumroad product URL.
+            Example: href="https://hirschhorn.gumroad.com/l/cashflow-founders"
+          -->
+          <a href="#" class="cta cta-buy" target="_blank" rel="noopener">
+            Buy Now →
+          </a>
+        </div>
+
+        <div class="book-trust" style="direction:ltr;">
+          <div class="trust-chip"><span class="chk">✓</span> Instant download</div>
+          <div class="trust-chip"><span class="chk">✓</span> Yours forever</div>
+          <div class="trust-chip"><span class="chk">✓</span> Any device</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BOOK 4: Money Rules -->
+    <div class="book-card reveal">
+      <div class="book-cover-col">
+        <div class="book-visual" style="background: linear-gradient(160deg, #1a2e0a 0%, #2e5010 50%, #1a3a08 100%);">
+          <div class="book-bar" style="background: #7bc142;"></div>
+          <div class="book-title-area">
+            <div class="book-cover-title" style="font-size:16px; line-height:1.25;">Money<br>Rules</div>
+            <div class="book-cover-sub">50 rules wealthy<br>people follow</div>
+          </div>
+          <div class="book-cover-author">Hirschhorn</div>
+          <div class="book-bar" style="background: #7bc142;"></div>
+        </div>
+        <span class="book-badge" style="background: #2E7D32; color: #fff;">⭐ New</span>
+      </div>
+
+      <div class="book-info" style="direction:ltr; text-align:left;">
+        <span class="book-lang-tag" style="direction:ltr;">🌍 English · Personal Finance</span>
+        <h3 class="book-name" style="direction:ltr;">Money Rules:<br>50 Rules Wealthy People Follow</h3>
+        <p class="book-tagline">The simple financial habits that separate the wealthy from everyone else</p>
+        <p class="book-pitch">
+          Wealthy people don't have a secret. They have better rules and a different relationship with money. Here are 50 of them — one rule per page, with a concrete action you can take today. No fluff. No theory. Just rules that work.
+        </p>
+
+        <div class="book-learns" style="direction:ltr; text-align:left;">
+          <div class="learns-title">What you'll learn</div>
+          <ul class="learns-list" style="direction:ltr;">
+            <li>How wealthy people think about money differently (it's not about earning more)</li>
+            <li>The daily habits that compound silently into serious wealth</li>
+            <li>What wealthy people never do with money (rule #23 will surprise you)</li>
+            <li>Long-term strategies that work regardless of market conditions</li>
+          </ul>
+        </div>
+
+        <div class="book-meta" style="direction:ltr;">
+          <div class="meta-chip">📄 PDF</div>
+          <div class="meta-chip">📖 58 pages</div>
+          <div class="meta-chip">⏱ ~40 min read</div>
+        </div>
+
+        <div class="book-purchase" style="direction:ltr;">
+          <div class="price-block">
+            <div class="price-was">$19</div>
+            <div class="price-now"><span class="price-currency">$</span>7</div>
+            <div class="price-type">one-time · yours forever</div>
+          </div>
+          <!--
+            TODO: Replace href with the actual Gumroad product URL.
+            Example: href="https://hirschhorn.gumroad.com/l/money-rules"
+          -->
+          <a href="#" class="cta cta-buy" target="_blank" rel="noopener">
+            Buy Now →
+          </a>
+        </div>
+
+        <div class="book-trust" style="direction:ltr;">
+          <div class="trust-chip"><span class="chk">✓</span> Instant download</div>
+          <div class="trust-chip"><span class="chk">✓</span> Yours forever</div>
+          <div class="trust-chip"><span class="chk">✓</span> Any device</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ========== AUTHOR STRIP ========== -->
+<section class="author-strip">
+  <div class="container author-strip-content">
+    <span class="author-eyebrow">מי כותבת את הספרים</span>
+    <h2 class="author-name">עינב הירשהורן</h2>
+    <p class="author-bio">
+      כלכלנית וחשבונאית בכירה, מדופלמת מטעם לשכת רואי החשבון. תואר שני במימון ויותר מ-20 שנה של עבודה עם עסקים. CFO לשעבר של מספר חברות. כיום מלמדת בעלי עסקים לקרוא את המספרים שלהם.
+    </p>
+    <div class="author-stats">
+      <div class="author-stat">
+        <div class="stat-num">20+</div>
+        <div class="stat-label">שנות ניסיון</div>
+      </div>
+      <div class="author-stat">
+        <div class="stat-num">60K+</div>
+        <div class="stat-label">עוקבים</div>
+      </div>
+      <div class="author-stat">
+        <div class="stat-num">MA</div>
+        <div class="stat-label">מימון</div>
+      </div>
+      <div class="author-stat">
+        <div class="stat-num">מאות</div>
+        <div class="stat-label">לקוחות מרוצים</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== GUARANTEE ========== -->
+<section class="guarantee-section">
+  <div class="container">
+    <div class="guarantee-card">
+      <div class="guarantee-icon">🛡️</div>
+      <h2 class="guarantee-title">אפס סיכון</h2>
+      <p class="guarantee-text">
+        קראת את הספר ולא מצאת בו ערך? כתבי לי תוך 7 ימים ותקבלי החזר מלא. ללא שאלות, ללא טפסים, ללא הסברים. זו ההבטחה שלי.
+      </p>
+      <span class="guarantee-badge">גאַרַנְטִי 7 ימים · החזר מלא</span>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FAQ ========== -->
+<section class="store-faq">
+  <div class="container">
+    <span class="section-kicker">שאלות נפוצות</span>
+    <h2 class="section-title">שאלות <span class="gold">ותשובות</span></h2>
+
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary class="faq-q">איך אני מקבלת את הספר לאחר הרכישה?</summary>
+        <div class="faq-a">מיד לאחר השלמת התשלום דרך Gumroad תקבלי מייל עם קישור להורדה. ניתן להוריד את הספר מיד ולשמור אותו לצמיתות בכל מכשיר שתרצי. הגישה לא פוקעת.</div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">באיזה פורמט הספרים?</summary>
+        <div class="faq-a">כל הספרים זמינים בפורמט PDF. ניתן לקרוא בכל מכשיר - מחשב, טאבלט, טלפון. לא דרוש תוכנה מיוחדת.</div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">האם אני יכולה לשלם בכרטיס ישראלי?</summary>
+        <div class="faq-a">כן. התשלום מתבצע דרך Gumroad, פלטפורמת תשלומים בינלאומית מאובטחת. ניתן לשלם בכל כרטיס אשראי ישראלי או בינלאומי.</div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">האם הספרים מעודכנים?</summary>
+        <div class="faq-a">כן. הספרים נכתבו ב-2026 ומבוססים על המציאות הכלכלית העכשווית. רוכשי הספרים מקבלים עדכונים עתידיים ללא תוספת תשלום.</div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">מה ההבדל בין הספרים העבריים לאנגליים?</summary>
+        <div class="faq-a">הספרים העבריים מותאמים לשוק הישראלי - עם דוגמאות ומינוח מהמציאות הישראלית. הספרים באנגלית מיועדים לקהל גלובלי, עם דוגמאות רלוונטיות לשוקי עולם. אין חפיפה בין הספרים.</div>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">Can I buy English books from Israel? / Can Israelis buy the English books?</summary>
+        <div class="faq-a">Absolutely. All books are available to anyone worldwide. You can buy the Hebrew and English books together — they cover complementary topics and there is no overlap.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer>
+  <div class="container">
+    <div class="footer-brand">הירשהורן פיננסים</div>
+    <p class="footer-text">עינב הירשהורן · כלכלנית וחשבונאית בכירה · בעלת הירשהורן פיננסים בע"מ</p>
+    <p class="footer-text" style="margin-top: 6px;">© 2026 · כל הזכויות שמורות</p>
+    <div class="footer-back">
+      <a href="index.html">← חזרה לאתר הראשי</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) entry.target.classList.add('in-view');
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
